@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import React, { useState } from 'react';
 import { FiMenu } from 'react-icons/fi';
 import { IoHome } from "react-icons/io5";
